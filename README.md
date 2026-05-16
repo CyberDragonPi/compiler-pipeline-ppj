@@ -41,7 +41,7 @@ This project was developed in collaboration with [@ebosnjak](https://github.com/
 ## Repository Structure
 
 ```text
-compiler-pipeline-ppj/
+compiler-pipeline/
 │
 ├── docs/
 ├── lab1-lexical-analysis/
