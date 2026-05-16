@@ -32,6 +32,12 @@ Generation of FRISC assembly instructions for the same simplified C-like languag
 - Semantic analysis
 - FRISC assembly
 
+
+## Collaboration
+
+This project was developed in collaboration with [@ebosnjak](https://github.com/ebosnjak) as part of the Programming Language Translation course.
+
+
 ## Repository Structure
 
 ```text
